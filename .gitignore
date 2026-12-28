@@ -1,0 +1,18 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+logs/
+*.log
+
+models/
+*.joblib
+
+*.bak
+src_backup/
+
+# Old duplicate files in the project root
+/train.py
+/preprocess.py
